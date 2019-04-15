@@ -19,6 +19,7 @@
      - [Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Refraction)
      - [Reflection](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Reflection)
      - [Foam](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Foam)
+     - [Point Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_PointLighting)
      - [Back Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackLighting)
      - [Back Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackRefraction)
      - [Clip](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Clip)
