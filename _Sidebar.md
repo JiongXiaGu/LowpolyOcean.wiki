@@ -3,7 +3,7 @@
  - Start
  - Components
      - OceanController
-     - OceanCameraTask
+     - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanCameraTask)
      - OceanVolume
      - OceanRenderer
      - OceanSimpleRenderer
