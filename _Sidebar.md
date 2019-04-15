@@ -14,11 +14,11 @@
      - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData)
      - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData)
  - Ocean Effects
-     - Lighting
-     - Wave
-     - Refraction
-     - Reflection
-     - Foam
-     - Back Lighting
-     - Back Refraction
-     - Clip
+     - [Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Lighting)
+     - [Wave](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Wave)
+     - [Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Refraction)
+     - [Reflection](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Reflection)
+     - [Foam](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Foam)
+     - [Back Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackLighting)
+     - [Back Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackRefraction)
+     - [Clip](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Clip)
