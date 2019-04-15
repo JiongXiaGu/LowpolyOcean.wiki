@@ -13,3 +13,12 @@
      - [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/ProjectSettings)
      - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanData)
      - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/UnderOceanData)
+ - Ocean Effects
+     - Lighting
+     - Wave
+     - Refraction
+     - Reflection
+     - Foam
+     - Back Lighting
+     - Back Refraction
+     - Clip
