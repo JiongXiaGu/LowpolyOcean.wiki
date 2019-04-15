@@ -1,1 +1,1 @@
-start
+1. Need to provide a layer for rendering auxiliary textures, default is to use the lyaer 24, if you need to change it, see [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_ProjectSettings)
