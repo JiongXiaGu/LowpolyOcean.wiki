@@ -5,4 +5,4 @@
 
 3.The [script running version](https://docs.unity3d.com/Manual/dotnetProfileSupport.html) is .Net4.0 .
 
-4.Many effects don't support Mass. It's best to turn off the Mass option on camera that need to render water.
+4.Add Component [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanCameraTask) to any camera that need to render water, and turn off the camera's MSAA option (because some effects are not supported)
