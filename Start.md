@@ -7,6 +7,9 @@
 
 * Add Component [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanCameraTask) to any camera that need to render water, and turn off the camera's MSAA option (because some effects are not supported)
 
+* Make sure that [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_ProjectSettings) is initialized at runtime, the associated values will use the default. all examples will be initialized in the Component [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanController).
+
+
 | Color space | Script running version |
 | :---: | :---: |
 | ![Color space](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/ColorSpace.PNG) | ![Script running version](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/ScriptRunningVersion.PNG) |
