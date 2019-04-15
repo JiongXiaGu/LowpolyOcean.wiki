@@ -2,17 +2,17 @@
  - Home
  - Start
  - Components
-     - [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanController)
-     - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanCameraTask)
-     - [OceanVolume](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanVolume)
-     - [OceanRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanRenderer)
-     - [OceanSimpleRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanSimpleRenderer)
-     - [UnderOceanMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/UnderOceanMarkDrawer)
-     - [OceanClipMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanClipMarkDrawer)
-     - [OceanFollowTarget](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanFollowTarget)
-     - [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/ProjectSettings)
-     - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanData)
-     - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/UnderOceanData)
+     - [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanController)
+     - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanCameraTask)
+     - [OceanVolume](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanVolume)
+     - [OceanRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanRenderer)
+     - [OceanSimpleRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanSimpleRenderer)
+     - [UnderOceanMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanMarkDrawer)
+     - [OceanClipMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanClipMarkDrawer)
+     - [OceanFollowTarget](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanFollowTarget)
+     - [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_ProjectSettings)
+     - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData)
+     - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData)
  - Ocean Effects
      - Lighting
      - Wave
