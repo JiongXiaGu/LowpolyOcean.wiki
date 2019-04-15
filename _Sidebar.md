@@ -22,3 +22,4 @@
      - [Back Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackLighting)
      - [Back Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_BackRefraction)
      - [Clip](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Clip)
+ - [Upgrade Guide](https://github.com/JiongXiaGu/LowpolyOcean/wiki/UpgradeGuide)
