@@ -2,7 +2,7 @@
  - Home
  - Start
  - Components
-     - OceanController
+     - [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanController)
      - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/OceanCameraTask)
      - OceanVolume
      - OceanRenderer
