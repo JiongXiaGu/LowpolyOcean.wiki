@@ -1,4 +1,7 @@
 ### Contents
-100. First list item
-     - First nested list item
-       - Second nested list item
++-- _drafts
+|   +-- begin-with-the-crazy-ideas.textile
+|   +-- on-simplicity-in-technology.markdown
++-- _includes
+|   +-- footer.html
+|   +-- header.html
