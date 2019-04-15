@@ -3,9 +3,13 @@
  - Start
  - Components
      - OceanController
+     - OceanCameraTask
      - OceanVolume
      - OceanRenderer
      - OceanSimpleRenderer
      - UnderOceanMarkDrawer
      - OceanClipMarkDrawer
      - OceanFollowTarget
+     - ProjectSettings
+     - OceanData
+     - UnderOceanData
