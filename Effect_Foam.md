@@ -20,4 +20,12 @@ Mode EyeDepth:
 | Speed |  |
 | Rect |  |
 
+### Image
+SimpleEyeDepth:
+
+![SimpleEyeDepth](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Foam_SimpleEyeDepth_1.PNG)
+
+EyeDepth:
+
+![EyeDepth](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Foam_EyeDepth_1.PNG)
 
