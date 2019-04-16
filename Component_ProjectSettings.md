@@ -6,13 +6,13 @@ Some settings that need to be determined before the production start.
 
 | Property | Function |
 | --- | --- |
-| **RenderQueue** | [Rendering Order](https://docs.unity3d.com/Manual/SL-SubShaderTags.html) for water material |
-| *-Opaque* | The render queue is set to be **Opaque** and is generally used in conjunction with "DepthEffect.RenderMode.Camera" |
-| *-Transparent* | The render queue is set to be **Transparent** and is generally used in conjunction with "DepthEffect.RenderMode.Buffer" |
-| OceanLayer | |
+| **RenderQueue** | [Rendering Order](https://docs.unity3d.com/Manual/SL-SubShaderTags.html) for water material. |
+| *-Opaque* | The render queue is set to be **Opaque** and is generally used in conjunction with "DepthEffect.RenderMode.Camera". |
+| *-Transparent* | The render queue is set to be **Transparent** and is generally used in conjunction with "DepthEffect.RenderMode.Buffer". |
+| OceanLayer | Water layer, default is the builtin layer4 "water" |
 | MarkLayer | |
 
-| Depth Effect | Function |
+| DepthEffect. | Function |
 | --- | --- |
 | **RenderMode** |  |
 | *-Camera* |  |
@@ -22,18 +22,18 @@ Some settings that need to be determined before the production start.
 | TextureScale | |
 | EnablePointLights | |
 
-| Reflection | Function |
+| Reflection. | Function |
 | --- | --- |
 | CullingMask | |
 | CameraRenderingPath | |
 | TextureScale | |
 | EnablePointLights | |
 
-| OceanClip | Function |
+| OceanClip. | Function |
 | --- | --- |
 | TextureScale | |
 
-| UnderOceanMark | Function |
+| UnderOceanMark. | Function |
 | --- | --- |
 | TextureScale |  |
 | UnderOceanFornMark | |
@@ -41,6 +41,6 @@ Some settings that need to be determined before the production start.
 | OceanFornMark | |
 | OceanBackMark | |
 
-| Foam | Function |
+| Foam. | Function |
 | --- | --- |
 | EnabledFoamShpereCulling |  |
