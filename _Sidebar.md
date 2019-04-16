@@ -3,6 +3,7 @@
  - [Start](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Start)
  - [Description](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Description)
  - Components
+     - [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_ProjectSettings)
      - [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanController)
      - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanCameraTask)
      - [OceanVolume](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanVolume)
@@ -11,7 +12,6 @@
      - [UnderOceanMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanMarkDrawer)
      - [OceanClipMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanClipMarkDrawer)
      - [OceanFollowTarget](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanFollowTarget)
-     - [ProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_ProjectSettings)
      - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData)
      - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData)
  - Ocean Effects
