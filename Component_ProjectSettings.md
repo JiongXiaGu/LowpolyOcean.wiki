@@ -10,11 +10,11 @@ Some settings that need to be determined before the production start.
 | *-Opaque* | The render queue is set to be **Opaque** and is generally used in conjunction with "DepthEffect.RenderMode.Camera". |
 | *-Transparent* | The render queue is set to be **Transparent** and is generally used in conjunction with "DepthEffect.RenderMode.Buffer". |
 | OceanLayer | Water layer, default is the builtin layer4 "water" |
-| MarkLayer | |
+| MarkLayer | Layer for various auxiliary data generation, default is user layer24 |
 
 | DepthEffect. | Function |
 | --- | --- |
-| **RenderMode** |  |
+| **RenderMode** | How to generate a refraction texture |
 | *-Camera* |  |
 | *-Buffer* |  |
 | CullingMask | |
