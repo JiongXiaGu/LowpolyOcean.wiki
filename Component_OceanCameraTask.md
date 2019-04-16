@@ -2,7 +2,7 @@ OceanCameraTask is used with the [Camera](https://docs.unity3d.com/Manual/class-
 
 ***
 
-This class is only responsible for providing the details of the method of temporary texture generation. If more control is needed, the interface "ICameraTaskController" can be rewritten.
+This class is only responsible for providing the method of temporary texture generation. If more control is needed, the interface "ICameraTaskController" can be rewritten.
 
 ![OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanCameraTask.PNG)
 
