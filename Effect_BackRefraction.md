@@ -18,4 +18,12 @@ Mode Full:
 ### Image
 Mode Full:
 
-![Full]()
+![Full](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackRefraction_Full_1.PNG)
+
+Mode Simple:
+
+![Simple](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackRefraction_Simple_1.PNG)
+
+Mode None:
+
+![None](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackRefraction_None_1.PNG)
