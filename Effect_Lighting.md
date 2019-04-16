@@ -1,3 +1,5 @@
+# Lighting
+
 Lighting uses built-in [UnityPBS](https://docs.unity3d.com/Manual/shader-StandardShader.html), it looks good for the lowpoly effect. After the new render pipeline come out, new lighting effect may be add.
 
 ***
@@ -20,7 +22,7 @@ Mode UnityPBSAndFresnel :
 | Fresnel | Fresnel intensity. |
 | FresnelColor | Fresnel color. |
 
-### Formula(HLSL)
+## Methods(HLSL)
 Fresnel :
 ```HLSL
 half fresnel = tex2D(FresnelTexture, half4(max(0, dot(worldViewDir, worldNormal)), 0.5, 0, 0)).a;
