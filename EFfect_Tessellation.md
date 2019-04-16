@@ -1,4 +1,4 @@
-Abuot [Tessellation](https://docs.unity3d.com/Manual/SL-SurfaceShaderTessellation.html)
+Abuot [Tessellation](https://docs.unity3d.com/Manual/SL-SurfaceShaderTessellation.html), Only work at DX11.
 
 ***
 
