@@ -1,4 +1,4 @@
-The waves are simulated using textures.
+The waves are simulated using textures, generate wave height by blend texture channels.
 
 ***
 
@@ -8,11 +8,11 @@ The waves are simulated using textures.
 | --- | --- |
 | Texture |  |
 | **Wave0~n** |  |
-| _-Rect_ |  |
-| _-Angle_ |  |
-| _-HeightPow_ |  |
-| _-HeightScale_ |  |
-| _-SpeedZ_ |  |
+| _-Rect_ | xy : Texture central point scale, zw : texture size  |
+| _-Angle_ | Rotation angle, using Euler angle. |
+| _-HeightPow_ | Height power. height = textureHeight^HeightPow. |
+| _-HeightScale_ | Height scale. height *= textureHeight. |
+| _-SpeedZ_ | Speed of texture. |
 | **Vertex horizontal offset** |  |
 | _-Rect_ |  |
 | _-Angle_ |  |
