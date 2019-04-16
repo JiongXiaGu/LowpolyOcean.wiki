@@ -20,11 +20,13 @@ The waves are simulated using textures, generate wave height by blend texture ch
 | _-OffsetY_ | scale of y-direction offset. |
 | _-SpeedZ_ | Movement speed. |
 
-### Formula
-
+### Formula(HLSL)
 Wave0~n:
 ```HLSL
 float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
 uv.y -= SpeedZ * OceanTime;
 float resultHeight = pow(GetWaveTexture(uv).anyChannel, HeightPow) * HeightScale;
+```
+Vertex horizontal offset:
+```HLSL
 ```
