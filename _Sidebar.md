@@ -26,4 +26,9 @@
      - [Back Refraction](Effect_BackRefraction)
      - [Point Lighting](Effect_PointLighting)
      - [Clip](Effect_Clip)
+ - Under Ocean Effects
+     - [Lighting](UnderOceanEffect_Lighting)
+     - [Caustics](UnderOceanEffect_Caustics)
+     - [Fog](UnderOceanEffect_Fog)
+     - [Clip](UnderOceanEffect_Clip)
  - [Upgrade Guide](UpgradeGuide)
