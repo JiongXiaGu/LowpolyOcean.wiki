@@ -21,6 +21,10 @@ The waves are simulated using textures, generate wave height by blend texture ch
 | _-SpeedZ_ | Movement speed. |
 
 ### Formula
+
+Wave0~n:
 ```HLSL
-pow(1, 1);
+float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
+uv.y -= SpeedZ * OceanTime;
+float resultHeight = pow(GetWaveTexture(uv).anyChannel, HeightPow) * HeightScale;
 ```
