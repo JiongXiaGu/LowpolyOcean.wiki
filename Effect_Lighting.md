@@ -20,5 +20,13 @@ Mode UnityPBSAndFresnel :
 | Fresnel | Fresnel intensity. |
 | FresnelColor | Fresnel color. |
 
+### Formula(HLSL)
+Fresnel :
+```HLSL
+half fresnel = tex2D(FresnelTexture, half4(max(0, dot(worldViewDir, worldNormal)), 0.5, 0, 0)).a;
+fresnel = saturate(fresnel * Fresnel);
+albedo = lerp(albedo, FresnelColor, fresnel);
+```
+
 ### More
 Standard Shader : https://docs.unity3d.com/Manual/shader-StandardShader.html
