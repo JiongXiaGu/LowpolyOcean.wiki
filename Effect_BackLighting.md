@@ -15,3 +15,13 @@ Mode Artistic:
 | FresnelTexture |  |
 | FresneIntensity |  |
 | FresnelColor |  |
+
+### Image
+
+Enable under water fog:
+
+![BackLighting_Artistic_1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackLighting_Artistic_1.PNG)
+
+Disable under water fog:
+
+![BackLighting_Artistic_2](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackLighting_Artistic_2.PNG)
