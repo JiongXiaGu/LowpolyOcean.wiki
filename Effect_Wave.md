@@ -1,3 +1,5 @@
+# Wave
+
 The waves are simulated using textures, generate wave height by blend texture channels.
 
 ***
@@ -20,7 +22,7 @@ The waves are simulated using textures, generate wave height by blend texture ch
 | _-OffsetY_ | scale of y-direction offset. |
 | _-SpeedZ_ | Movement speed. **Note**: Speed will have different effect depend on the size(Rect.zw). |
 
-### Formula(HLSL)
+## Formula(HLSL)
 Wave0~n:
 ```HLSL
 float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
