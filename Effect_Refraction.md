@@ -19,7 +19,7 @@ Mode Full:
 | DeepColor | Deep water color, the specific calculation see the formula below. |
 | Offset | The refractive offset effect, shift the refractive content along the water surface normal. |
 
-## Formula(HLSL)
+## Method(HLSL)
 ResultColor:
 ```HLSL
 float fogFactor = GetOceanFogFactor(Clarity, oceanDepth);
