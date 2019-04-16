@@ -18,7 +18,7 @@ Mode Artistic:
 | FresneIntensity | Fresnel intensity. |
 | FresnelColor | Fresnel color. |
 
-## Formula(HLSL)
+## Methods(HLSL)
 ```HLSL
 half3 GetOceanBackArtisticLighting(half3 worldNormal, half3 worldViewDir, half3 lightDirection, half3 lightColor, float shadowAtten)
 {
