@@ -6,9 +6,9 @@ The waves are simulated using textures, generate wave height by blend texture ch
 
 | Property | Function |
 | --- | --- |
-| Texture |  |
+| Texture | Wave texture |
 | **Wave0~n** |  |
-| _-Rect_ | xy : Texture central point scale, zw : texture size  |
+| _-Rect_ | xy : central point scale, zw : size  |
 | _-Angle_ | Rotation angle, using Euler angle. |
 | _-HeightPow_ | Height power. height = textureHeight^HeightPow. |
 | _-HeightScale_ | Height scale. height *= textureHeight. |
