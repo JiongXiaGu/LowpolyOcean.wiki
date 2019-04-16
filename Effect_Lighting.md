@@ -16,9 +16,9 @@ Mode UnityPBSAndFresnel :
 | Smoothness | [Metallic mode: Metallic Parameter](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterMetallic.html). |
 | Occlusion | [Occlusion Map](https://docs.unity3d.com/Manual/StandardShaderMaterialParameterOcclusionMap.html) |
 | ShadowAttenuation | The intensity of the water receive shadow, the smaller the value, the stronger the shadow. |
-| FresnelTexture |  |
-| Fresnel |  |
-| FresnelColor |  |
+| FresnelTexture | Fresnel intensity curve map. |
+| Fresnel | Fresnel intensity. |
+| FresnelColor | Fresnel color. |
 
 ### More
 Standard Shader : https://docs.unity3d.com/Manual/shader-StandardShader.html
