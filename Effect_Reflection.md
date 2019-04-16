@@ -2,3 +2,12 @@ Reflection effect, The resources required for reflection are provided by [OceanC
 
 ***
 
+Mode SimpleOffset:
+
+![SimpleOffset](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Reflection_SimpleOffset.PNG)
+
+| Property | Function |
+| --- | --- |
+| Intensity |  |
+| Offset |  |
+| HeightOffset |  |
