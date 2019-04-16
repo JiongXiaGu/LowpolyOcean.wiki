@@ -15,8 +15,8 @@ Some settings that need to be determined before the production start.
 | DepthEffect. | Function |
 | --- | --- |
 | **RenderMode** | How to generate a refraction texture |
-| *-Camera* |  |
-| *-Buffer* |  |
+| *-Camera* | Generate with specific camera, support transparent and geometric rendering queues, can receive shadows. |
+| *-Buffer* | Generate with [CommandBuffer](https://docs.unity3d.com/Manual/GraphicsCommandBuffers.html), support transparent only, can't receive shadows, but the performance is relatively cheap. |
 | CullingMask | |
 | CameraRenderingPath | |
 | TextureScale | |
