@@ -7,8 +7,8 @@ Some settings that need to be determined before the production start.
 | Property | Function |
 | --- | --- |
 | **RenderQueue** | [Rendering Order](https://docs.unity3d.com/Manual/SL-SubShaderTags.html) for water material |
-| *-Opaque* |  |
-| *-Transparent* |  |
+| *-Opaque* | The render queue is set to be **Opaque** and is generally used in conjunction with "DepthEffect.RenderMode.Camera" |
+| *-Transparent* | The render queue is set to be **Transparent** and is generally used in conjunction with "DepthEffect.RenderMode.Buffer" |
 | OceanLayer | |
 | MarkLayer | |
 
