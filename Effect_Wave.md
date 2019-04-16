@@ -8,19 +8,19 @@ The waves are simulated using textures, generate wave height by blend texture ch
 | --- | --- |
 | Texture | Wave texture |
 | **Wave0~n** |  |
-| _-Rect_ | xy : central point scale, zw : size  |
+| _-Rect_ | xy : central point scale, zw : size.  |
 | _-Angle_ | Rotation angle, using Euler angle. |
 | _-HeightPow_ | Height power. height = textureHeight^HeightPow. |
 | _-HeightScale_ | Height scale. height *= textureHeight. |
-| _-SpeedZ_ | Speed of texture. |
+| _-SpeedZ_ | Movement speed. |
 | **Vertex horizontal offset** |  |
-| _-Rect_ |  |
-| _-Angle_ |  |
-| _-OffsetX_ |  |
-| _-OffsetY_ |  |
-| _-SpeedZ_ |  |
+| _-Rect_ | xy : central point scale, zw : size. |
+| _-Angle_ | Rotation angle, using Euler angle. |
+| _-OffsetX_ | scale of x-direction offset. |
+| _-OffsetY_ | scale of y-direction offset. |
+| _-SpeedZ_ | Movement speed. |
 
-### Method
+### Formula
 ```HLSL
 pow(1, 1);
 ```
