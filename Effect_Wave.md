@@ -25,7 +25,7 @@ Wave0~n:
 ```HLSL
 float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
 uv.y -= SpeedZ * OceanTime;
-float resultHeight = pow(GetWaveTexture(uv).anyChannel, HeightPow) * HeightScale;
+float resultHeight = worldPos.y + pow(GetWaveTexture(uv).anyChannel, HeightPow) * HeightScale;
 ```
 Vertex horizontal offset:
 ```HLSL
