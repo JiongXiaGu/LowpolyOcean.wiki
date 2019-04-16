@@ -10,8 +10,8 @@ The waves are simulated using textures, generate wave height by blend texture ch
 | **Wave0~n** |  |
 | _-Rect_ | xy : central point scale, zw : size.  |
 | _-Angle_ | Rotation angle, using Euler angle. |
-| _-HeightPow_ | Height power. height = textureHeight^HeightPow. |
-| _-HeightScale_ | Height scale. height *= textureHeight. |
+| _-HeightPow_ | Height power. _resultHeight = textureHeight^HeightPow_. |
+| _-HeightScale_ | Height scale. _resultHeight *= textureHeight_. |
 | _-SpeedZ_ | Movement speed. |
 | **Vertex horizontal offset** |  |
 | _-Rect_ | xy : central point scale, zw : size. |
