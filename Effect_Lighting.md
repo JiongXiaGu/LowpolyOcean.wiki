@@ -1,4 +1,4 @@
-Lighting uses built-in UnityPBS, it looks good for the lowpoly effect. After the new render pipeline come out, new lighting effect may be added.
+Lighting uses built-in [UnityPBS](https://docs.unity3d.com/Manual/shader-StandardShader.html), it looks good for the lowpoly effect. After the new render pipeline come out, new lighting effect may be added.
 
 ***
 Mode UnityPBS:
@@ -8,7 +8,6 @@ Mode UnityPBS:
 Mode UnityPBSAndFresnel :
 
 ![UnityPBSAndFresnel](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Lighting_UnityPBSAndFresnel.PNG)
-
 
 | Property | Function |
 | --- | --- |
@@ -20,3 +19,6 @@ Mode UnityPBSAndFresnel :
 | FresnelTexture |  |
 | Fresnel |  |
 | FresnelColor |  |
+
+### More
+Standard Shader : https://docs.unity3d.com/Manual/shader-StandardShader.html
