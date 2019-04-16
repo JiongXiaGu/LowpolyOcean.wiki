@@ -3,7 +3,7 @@
  - [Start](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Start)
  - [Description](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Description)
  - Components
-     - [ProjectSettings](wiki/Component_ProjectSettings.md)
+     - [ProjectSettings](LowpolyOcean.wiki/Component_ProjectSettings.md)
      - [OceanController](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanController)
      - [OceanCameraTask](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanCameraTask)
      - [OceanVolume](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanVolume)
