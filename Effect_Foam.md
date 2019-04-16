@@ -13,12 +13,12 @@ Mode EyeDepth:
 
 | Property | Function |
 | --- | --- |
-| Color |  |
-| Intensity |  |
-| Range |  |
-| Texture |  |
-| Speed |  |
-| Rect |  |
+| Color | Foam color. |
+| Intensity | Foam intensity. |
+| Range | Foam range. |
+| Texture | Foam texture, The texture use only one color channel(R) to create a more complex foam effect by bland. |
+| Speed | xy : the speed of the item 1, zw: the speed of the item 2. |
+| Rect | Relative to the size of the world, xy : central point scale, zw : size. |
 
 ### Image
 SimpleEyeDepth:
