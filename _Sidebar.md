@@ -15,8 +15,9 @@
      - [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData)
      - [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData)
  - Ocean Effects
-     - [Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Lighting)
+     - [Tessellation](https://github.com/JiongXiaGu/LowpolyOcean/wiki/EFfect_Tessellation)
      - [Wave](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Wave)
+     - [Lighting](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Lighting)
      - [Refraction](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Refraction)
      - [Reflection](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Reflection)
      - [Foam](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Effect_Foam)
