@@ -8,13 +8,18 @@ Mode Artistic:
 
 | Property | Function |
 | --- | --- |
-| Color |  |
-| SpecularPow |  |
-| SpecularColor |  |
-| ShadowAttenuation |  |
-| FresnelTexture |  |
-| FresneIntensity |  |
-| FresnelColor |  |
+| Color | Color of the surface. |
+| SpecularPow | Specular power. |
+| SpecularColor | SpecularColor color. |
+| ShadowAttenuation | The intensity of the water receive shadow, the smaller the value, the stronger the shadow. |
+| FresnelTexture | Fresnel intensity map, use only alpha channel. |
+| FresneIntensity | Fresnel intensity. |
+| FresnelColor | Fresnel color. |
+
+### Formula(HLSL)
+```HLSL
+
+```
 
 ### Image
 
