@@ -8,15 +8,15 @@ The waves are simulated using textures, generate wave height by blend texture ch
 
 | Property | Function |
 | --- | --- |
-| Texture | Wave texture. |
+| Texture | Wave texture. save different wave map in each color channel. |
 | Angle | Wave angle, using Euler angle. |
-| **Wave0~n** |  |
+| **Wave0~2** | Color channel _r, g, b_ |
 | _-Rect_ | Relative to the size of the world, xy : central point scale, zw : size.  |
 | _-Angle_ | Rotation angle, using Euler angle. |
 | _-HeightPow_ | Height power. _resultHeight = textureHeight^HeightPow_. |
 | _-HeightScale_ | Height scale. _resultHeight *= textureHeight_. |
 | _-SpeedZ_ | Movement speed. **Note**: Speed will have different effect depend on the size(Rect.zw).  |
-| **Vertex horizontal offset** |  |
+| **Vertex horizontal offset** | Color channel _a_ |
 | _-Rect_ | Relative to the size of the world, xy : central point scale, zw : size. |
 | _-Angle_ | Rotation angle, using Euler angle. |
 | _-OffsetX_ | scale of x-direction offset. |
