@@ -4,6 +4,7 @@ _UnderOceanMarkDrawer_ is used with _MeshRenderer_, _MeshFilter_, _UnderOceanEff
 
 The role is to mark the area that need to be render as a under water effect.
 
+**Note** : This object is generally not render by a refraction camera and refraction camera.
 ***
 
 ![UnderOceanMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark.PNG)
