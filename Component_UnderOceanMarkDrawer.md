@@ -2,6 +2,8 @@
 
 _UnderOceanMarkDrawer_ is used with _MeshRenderer_, _MeshFilter_, _UnderOceanEffectOnly Material_. Is the key component to achieve underwater effects.
 
+The role is to mark the area that need to be render as a under water effect.
+
 ***
 
 ![UnderOceanMarkDrawer](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark.PNG)
@@ -17,6 +19,9 @@ _UnderOceanMarkDrawer_ is used with _MeshRenderer_, _MeshFilter_, _UnderOceanEff
 ## Description
 
 Adjust component position according to camera position relative to sea level.
+
+Blue line : sea level.
+
 Example1 :
 
 ![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_3.PNG)
