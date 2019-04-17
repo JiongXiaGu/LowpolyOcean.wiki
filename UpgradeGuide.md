@@ -8,6 +8,7 @@
 * Add Component _OceanVolume_.
 * Add Component _OceanRenderer_.
 * Add Component _OceanObstructMarkDrawer_.
+* Add Component _OceanFollowTarget_.
 
 ## UpgradeGuide
 
