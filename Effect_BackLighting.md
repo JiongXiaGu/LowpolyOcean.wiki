@@ -39,10 +39,10 @@ half3 GetOceanBackArtisticLighting(half3 worldNormal, half3 worldViewDir, half3 
 
 ## Image
 
-Enable under water fog:
+Disable under water fog:
 
 ![BackLighting_Artistic_1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackLighting_Artistic_1.PNG)
 
-Disable under water fog:
+Enable under water fog:
 
 ![BackLighting_Artistic_2](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/BackLighting_Artistic_2.PNG)
