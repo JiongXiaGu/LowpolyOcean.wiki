@@ -2,7 +2,6 @@ Time : 20190418
 
 ## Update content
 
-### 1.2:
 * The previous **OceanSettings** feature was split into _OceanDataBase_, _OceanMaterialData_, _OceanMaterialMode_.
 * The previous **UnderOceanSettings** feature was split into _UnderOceanDataBase_, _UnderOceanMaterialData_, _UnderOceanMaterialMode_.
 * The previous **OceanRender** feature was split into _OceanRenderer_, _OceanSimpleRenderer_.
