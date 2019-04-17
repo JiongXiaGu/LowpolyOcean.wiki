@@ -14,7 +14,7 @@ This component solves like this :
 
 ![1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanObstructMarkDrawer_1.PNG)
 
-You can see that the scene is like this.
+You can see the scene is like this :
 
 ![2](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanObstructMarkDrawer_3.PNG)
 
