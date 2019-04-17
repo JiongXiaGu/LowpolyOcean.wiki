@@ -1,1 +1,0 @@
-UpgradeGuide_1.1_to_1.2
