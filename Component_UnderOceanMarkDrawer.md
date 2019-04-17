@@ -32,4 +32,6 @@ Example2 :
 
 ## Image
 
-![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_2.PNG)
+![1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_1.PNG)
+
+![2](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_2.PNG)
