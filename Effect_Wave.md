@@ -8,7 +8,8 @@ The waves are simulated using textures, generate wave height by blend texture ch
 
 | Property | Function |
 | --- | --- |
-| Texture | Wave texture |
+| Texture | Wave texture. |
+| Angle | Wave angle, using Euler angle. |
 | **Wave0~n** |  |
 | _-Rect_ | Relative to the size of the world, xy : central point scale, zw : size.  |
 | _-Angle_ | Rotation angle, using Euler angle. |
@@ -25,14 +26,14 @@ The waves are simulated using textures, generate wave height by blend texture ch
 ## Methods(HLSL)
 Wave0~n:
 ```HLSL
-float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
+float2 uv = GetWorldWaveUV(worldPos.xz, Angle + currentAngle, Rect);
 uv.y -= SpeedZ * OceanTime;
 float resultHeight = pow(GetWaveTexture(uv).anyChannel, HeightPow) * HeightScale;
 resultHeight += worldPos.y;
 ```
 Vertex horizontal offset:
 ```HLSL
-float2 uv = GetWorldWaveUV(worldPos.xz, Angle, Rect);
+float2 uv = GetWorldWaveUV(worldPos.xz, Angle + currentAngle, Rect);
 uv.y -= SpeedZ * OceanTime;
 worldPos.xz += float2(OffsetX, OffsetY) * GetWaveTexture(uv).anyChannel;
 ```
