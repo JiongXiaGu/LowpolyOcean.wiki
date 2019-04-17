@@ -37,3 +37,12 @@ float2 uv = GetWorldWaveUV(worldPos.xz, Angle + currentAngle, Rect);
 uv.y -= SpeedZ * OceanTime;
 worldPos.xz += float2(OffsetX, OffsetY) * GetWaveTexture(uv).anyChannel;
 ```
+
+## Image
+
+![Wave_1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_1.PNG)
+![Wave_2](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_2.PNG)
+![Wave_3](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_3.PNG)
+![Wave_4](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_4.PNG)
+![Wave_5](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_5.PNG)
+![Wave_6](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Wave_6.PNG)
