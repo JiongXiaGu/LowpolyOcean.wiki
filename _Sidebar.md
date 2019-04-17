@@ -27,6 +27,7 @@
      - [Back Refraction](Effect_BackRefraction)
      - [Point Lighting](Effect_PointLighting)
      - [Clip](Effect_Clip)
+     - [Ripple](Effect_Ripple)
  - [Under Water Effects](Effect_UnderWaterEffects)
      - [Lighting](UnderOceanEffect_Lighting)
      - [Caustics](UnderOceanEffect_Caustics)
