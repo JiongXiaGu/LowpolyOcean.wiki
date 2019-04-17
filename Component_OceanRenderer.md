@@ -1,6 +1,6 @@
 # OceanRenderer
 
-More general request render method, need to be used together with MeshFilter, MeshRenderer, Ocean Material.
+More general request render method, need to be used together with _MeshFilter_, _MeshRenderer_, _LowpolyOcean Material_.
 
 ***
 
