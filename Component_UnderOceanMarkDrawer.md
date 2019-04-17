@@ -13,3 +13,14 @@ _UnderOceanMarkDrawer_ is used with _MeshRenderer_, _MeshFilter_, _UnderOceanEff
 | MaxOffset | Maximum offset from sea level. |
 | WaveHeight | Sea level offset. |
 | MarkMaterial | Material using the "LowpolyOcean/MarkUnderOcean" shader. |
+
+## Description
+
+Adjust component position according to camera position relative to sea level.
+Example1 :
+
+![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_3.PNG)
+
+Example2 :
+
+![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_4.PNG)
