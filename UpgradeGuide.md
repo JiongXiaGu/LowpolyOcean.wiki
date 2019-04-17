@@ -1,1 +1,17 @@
-[1.1 to 1.2](https://github.com/JiongXiaGu/LowpolyOcean/wiki/UpgradeGuide_1.1_to_1.2)
+## Update content
+
+### 1.2:
+* The previous **OceanSettings** feature was split into _OceanDataBase_, _OceanMaterialData_, _OceanMaterialMode_.
+* The previous **UnderOceanSettings** feature was split into _UnderOceanDataBase_, _UnderOceanMaterialData_, _UnderOceanMaterialMode_.
+* The previous **OceanRender** feature was split into _OceanRenderer_, _OceanSimpleRenderer_.
+* Remove Component **OceanRenderTrigger**.
+* Add Component _OceanVolume_.
+* Add Component _OceanRenderer_.
+* Add Component _OceanObstructMarkDrawer_.
+
+## UpgradeGuide
+
+### 1.1 to 1.2
+I am very sorry, I changed a lot of content in the C# section.
+
+Recommend to delete old assets and re-import version 1.2.
