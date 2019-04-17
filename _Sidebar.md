@@ -10,6 +10,7 @@
      - [OceanRenderer](Component_OceanRenderer)
      - [OceanSimpleRenderer](Component_OceanSimpleRenderer)
      - [UnderOceanMarkDrawer](Component_UnderOceanMarkDrawer)
+     - [OceanObstructMarkDrawer](Component_OceanObstructMarkDrawer)
      - [OceanClipMarkDrawer](Component_OceanClipMarkDrawer)
      - [OceanFollowTarget](Component_OceanFollowTarget)
      - [OceanData](Component_OceanData)
