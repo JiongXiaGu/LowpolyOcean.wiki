@@ -29,3 +29,7 @@ Example1 :
 Example2 :
 
 ![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_4.PNG)
+
+## Image
+
+![Example1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanMark_2.PNG)
