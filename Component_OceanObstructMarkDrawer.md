@@ -7,7 +7,7 @@ Subscribe to the ocean mark draw event and draw content.
 | Property | Function |
 | --- | --- |
 | Mesh | Mesh for draw. |
-| Material | Material for draw. |
+| Material | Material for draw, material use "LowpolyOcean/MarkOceanObstruct" shader. |
 
 ## Description
 This component solves like this :
