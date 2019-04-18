@@ -16,3 +16,9 @@ Responsible for update the water material, provides multiple water data blend an
 | -_Material_ | Material using the "LowpolyOcean/LowpolyOcean" shader |
 | -_MarkMaterial_ | Material using the "LowpolyOcean/MarkOcean" shader |
 | isAutoUpdateMaterial | (EditorOnly)Is the material updated automatically when the data changes? |
+
+## OceanMaterialData
+Save water material data, Inherited from "ScriptableObject".
+***
+
+
