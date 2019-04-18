@@ -11,7 +11,6 @@ You can add underwater effects to your custom shader.
 ## Example
 
 [ExampleDiffuse.shader](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Examples/ExampleDiffuse.shader)
-(I don't know why the format is so ugly after uploading...)
 
 Key piece :
 ```HLSL
