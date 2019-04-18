@@ -21,4 +21,6 @@ Responsible for update the water material, provides multiple water data blend an
 Save water material data, Inherited from "ScriptableObject".
 ***
 
-
+## OceanMaterialMode
+Save water material keywords, Inherited from "ScriptableObject".
+***
