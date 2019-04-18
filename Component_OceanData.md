@@ -20,7 +20,9 @@ Responsible for update the water material, provides multiple water data blend an
 ## OceanMaterialData
 Save water material data, Inherited from "ScriptableObject".
 ***
+![OceanMaterialData](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanMaterialData.PNG)
 
 ## OceanMaterialMode
 Save water material keywords, Inherited from "ScriptableObject".
 ***
+![OceanMaterialMode](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanMaterialMode.PNG)
