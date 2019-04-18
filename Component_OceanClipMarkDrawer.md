@@ -36,7 +36,7 @@ Pay attention to the normal direction of the "bucket" models(red line).
 ![Bucket](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanClipMarkDrawer_1.PNG)
 ![Cover](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanClipMarkDrawer_2.PNG)
 
-Like this, you need to close this component.
+Some time like this(Shipwreck), you need to close this component.
 ```C#
 OceanClipMarkDrawer drawer = GetComponent<OceanClipMarkDrawer>();
 drawer.enabled = false;
