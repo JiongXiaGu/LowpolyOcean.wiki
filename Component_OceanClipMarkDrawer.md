@@ -44,6 +44,8 @@ drawer.enabled = false;
 
 ![Cabin](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanClipMarkDrawer_7.PNG)
 
+![Cabin](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanClipMarkDrawer_8.PNG)
+
 ## Effect
 In the "bucket":
 
