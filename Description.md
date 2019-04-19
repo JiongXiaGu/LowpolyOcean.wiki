@@ -19,5 +19,5 @@ If your water doesn't need to receive shadows, you can change the [ProjectSettin
 
 If there are a lot of objects in the scene, this setting can save a lot of performance.
 
-But the price is no shadow.
+But the price is no shadow on water.
 ![TransparentOcean](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/TransparentOcean.PNG)
