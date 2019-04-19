@@ -12,3 +12,6 @@ Support directional light only.
 | ShadowAttenClamp | X : Minimum attenuation, Y : Maximum attenuation. |
 | ShadowIntensity | Shadow intensity in water. |
 
+## Image
+
+![1](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanEffect_Lighting_1.PNG)
