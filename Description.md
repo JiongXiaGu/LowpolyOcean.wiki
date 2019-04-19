@@ -1,12 +1,6 @@
-## Update mode
+## Support
 
-![Flowchart](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Flowchart.jpg)
 
-| Interface | Subclass |
-| :---: | --- |
-| OceanRendererBase | [OceanRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanRenderer), [OceanSimpleRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanSimpleRenderer) |
-| OceanDataBase | [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData) |
-| UnderOceanDataBase | [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData) |
 
 ## Performance
 Performance is mainly consume on refraction camera and reflection camera.
@@ -21,3 +15,13 @@ If there are a lot of objects in the scene, this setting can save a lot of perfo
 
 But the price is no shadow on water.
 ![TransparentOcean](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/TransparentOcean.PNG)
+
+## Update mode
+
+![Flowchart](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Flowchart.jpg)
+
+| Interface | Subclass |
+| :---: | --- |
+| OceanRendererBase | [OceanRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanRenderer), [OceanSimpleRenderer](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanSimpleRenderer) |
+| OceanDataBase | [OceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_OceanData) |
+| UnderOceanDataBase | [UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/wiki/Component_UnderOceanData) |
