@@ -1,6 +1,18 @@
-## Support
-The main design is used on PC, if it does not turn on reflection, refraction, clip function, it can also run well on mobile devices.
-Recommended for platforms that support DX10 or higher.
+## Description
+* The main design is use on PC, if turn off reflection, refraction, clip function, it can also run well on mobile devices.
+Recommended for use on platforms that support DX10 or higher.
+
+* Color space use "Linear", script running version is .Net4.0.
+
+* Shader works in **_Forward_** and **_Deferred_** rendering paths.
+
+* Under water effect is only working **_Forward_** rendering path.
+
+* Shader lighting is use "UnityPBS".
+
+* Most of the calculation are run in GPU.
+
+* Use this tool for serialization material parameters, and draw shader UI : https://github.com/JiongXiaGu/ShaderAccessor 
 
 ## Performance
 Performance is mainly consume on refraction camera and reflection camera.
