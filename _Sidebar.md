@@ -1,8 +1,8 @@
 ## Contents
  - [Home](Home)
- - [Description](Description)
  - [Start](Start)
- - Components
+ - [Performance](Performance)
+ - [Components](Components)
      - [ProjectSettings](Component_ProjectSettings)
      - [OceanController](Component_OceanController)
      - [OceanCameraTask](Component_OceanCameraTask)
