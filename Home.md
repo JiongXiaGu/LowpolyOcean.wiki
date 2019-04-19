@@ -16,7 +16,7 @@ _Lowpolyocean_ is a low polygon style water shader.
 
 * Most of the calculation are run in GPU.
 
-* Use this tool for serialization material parameters, and draw shader UI : https://github.com/JiongXiaGu/ShaderAccessor 
+* Use this tool to help serialization material parameters, and draw shader UI : https://github.com/JiongXiaGu/ShaderAccessor 
 
 ## DEMO
 
