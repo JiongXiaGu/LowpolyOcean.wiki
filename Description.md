@@ -4,9 +4,9 @@ Recommended for use on platforms that support DX10 or higher.
 
 * Color space use "Linear", script running version is .Net4.0.
 
-* Shader works in **_Forward_** and **_Deferred_** rendering paths.
+* Shader work in **_Forward_** and **_Deferred_** rendering paths.
 
-* Under water effect is only working **_Forward_** rendering path.
+* Under water effect is only work in **_Forward_** rendering path.
 
 * Shader lighting is use "UnityPBS".
 
