@@ -1,7 +1,6 @@
 ## Support
-
-
-
+The main design is used on PC, if it does not turn on reflection, refraction, clip function, it can also run well on mobile devices.
+Recommended for platforms that support DX10 or higher.
 
 ## Performance
 Performance is mainly consume on refraction camera and reflection camera.
