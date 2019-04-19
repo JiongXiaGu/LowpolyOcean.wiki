@@ -1,4 +1,3 @@
-Welcome to the LowpolyOcean wiki!
 
 _Lowpolyocean_ is a low polygon style water shader.
 
