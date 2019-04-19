@@ -1,5 +1,5 @@
 # UnderOceanData
-Responsible for update underwater effect data.
+Responsible for update underwater effect data, Inherited from "UnderOceanDataBase".
 ***
 ![UnderOceanData](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/UnderOceanData.PNG)
 
