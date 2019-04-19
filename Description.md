@@ -18,5 +18,6 @@ If your water doesn't need to receive shadows, you can change the [ProjectSettin
 ![MobileProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/MobileProjectSettings.PNG)
 
 If there are a lot of objects in the scene, this setting can save a lot of performance.
+
 But the price is no shadow.
 ![TransparentOcean](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/TransparentOcean.PNG)
