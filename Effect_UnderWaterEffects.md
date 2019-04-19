@@ -2,7 +2,7 @@
 
 Current underwater effects have many limitations, only support _forward_ rendering path.
 
-For objects that need to achieve underwater effects, need use special materials.
+For objects that need to achieve underwater effects, need use special material.
 
 Standard shader override has been provided in the project.
 
