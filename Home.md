@@ -2,17 +2,20 @@
 _Lowpolyocean_ is a low polygon style water shader.
 
 ## Description
+
+* Only support **Perspective** camera.
+
+* Shader work at **_Forward_** and **_Deferred_** rendering paths.
+
+* Under water effect is only work at **_Forward_** rendering path.
+
+* Script running version is **.Net4.0**.
+
+* Shader lighting is use "UnityPBS".
+
 * The main design is use on PC, if turn on reflection from buff and turn off refraction, clip function(change at [ProjectSettings](Component_ProjectSettings)), it can also run well on mobile devices.
 
 * Recommended for use on platforms that support DX10 or higher.
-
-* Color space use "Linear", script running version is .Net4.0.
-
-* Shader work in **_Forward_** and **_Deferred_** rendering paths.
-
-* Under water effect is only work in **_Forward_** rendering path.
-
-* Shader lighting is use "UnityPBS".
 
 * Most calculation are run in GPU.
 
