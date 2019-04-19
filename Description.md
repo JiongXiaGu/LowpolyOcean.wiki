@@ -1,5 +1,5 @@
 ## Description
-* The main design is use on PC, if turn off reflection, refraction, clip function, it can also run well on mobile devices.
+* The main design is use on PC, if turn on reflection from buff and turn off refraction, clip function, it can also run well on mobile devices.
 Recommended for use on platforms that support DX10 or higher.
 
 * Color space use "Linear", script running version is .Net4.0.
