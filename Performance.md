@@ -1,0 +1,13 @@
+# Performance
+Performance is mainly consume on refraction camera and reflection camera.
+![Profiler](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/Profiler.PNG)
+
+## Optimization
+If your water doesn't need to receive shadows, you can change the [ProjectSettings](Component_ProjectSettings), set _RenderQueue_ to _Transparent_ and _DepthEffect.RenderMode_ to _Buffer_. See the image below:
+
+![MobileProjectSettings](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/MobileProjectSettings.PNG)
+
+If there are a lot of objects in the scene, this setting can save a lot of performance.
+
+But the price is no shadow on water.
+![TransparentOcean](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/TransparentOcean.PNG)
