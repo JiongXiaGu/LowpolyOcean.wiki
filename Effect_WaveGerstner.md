@@ -1,4 +1,4 @@
-# Gerstner Wave
+# Wave Gerstner
 not ready yet.
 ***
 
