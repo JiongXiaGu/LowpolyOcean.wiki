@@ -15,26 +15,6 @@
 </details>
 
 <details>
-<summary>Components</summary>
-<p>
-
-* [ProjectSettings](Component_ProjectSettings)
-* [OceanController](Component_OceanController)
-* [OceanCameraTask](Component_OceanCameraTask)
-* [OceanVolume](Component_OceanVolume)
-* [OceanRenderer](Component_OceanRenderer)
-* [OceanSimpleRenderer](Component_OceanSimpleRenderer)
-* [UnderOceanMarkDrawer](Component_UnderOceanMarkDrawer)
-* [OceanObstructMarkDrawer](Component_OceanObstructMarkDrawer)
-* [OceanClipMarkDrawer](Component_OceanClipMarkDrawer)
-* [OceanFollowTarget](Component_OceanFollowTarget)
-* [OceanData](Component_OceanData)
-* [UnderOceanData](Component_UnderOceanData)
-
-</p>
-</details>
-
-<details>
 <summary>Ocean Effects</summary>
 <p>
 
@@ -63,6 +43,26 @@
 * [Caustics](UnderOceanEffect_Caustics)
 * [Fog](UnderOceanEffect_Fog)
 * [Clip](UnderOceanEffect_Clip)
+
+</p>
+</details>
+
+<details>
+<summary>Components</summary>
+<p>
+
+* [ProjectSettings](Component_ProjectSettings)
+* [OceanController](Component_OceanController)
+* [OceanCameraTask](Component_OceanCameraTask)
+* [OceanVolume](Component_OceanVolume)
+* [OceanRenderer](Component_OceanRenderer)
+* [OceanSimpleRenderer](Component_OceanSimpleRenderer)
+* [UnderOceanMarkDrawer](Component_UnderOceanMarkDrawer)
+* [OceanObstructMarkDrawer](Component_OceanObstructMarkDrawer)
+* [OceanClipMarkDrawer](Component_OceanClipMarkDrawer)
+* [OceanFollowTarget](Component_OceanFollowTarget)
+* [OceanData](Component_OceanData)
+* [UnderOceanData](Component_UnderOceanData)
 
 </p>
 </details>
