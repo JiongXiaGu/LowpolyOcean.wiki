@@ -3,7 +3,7 @@
 * [Start](Start)
 * [Performance](Performance)
 
-<details open>
+<details>
 <summary>Components</summary>
 
 * [Components](Components)
@@ -22,7 +22,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary>Ocean Effects</summary>
 
 * [ShaderDescription](Shader_Description)
@@ -41,7 +41,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary>Under Water Effects</summary>
 
 * [Under Water Effects](Effect_UnderWaterEffects)
@@ -52,7 +52,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary>Versions</summary>
 
 * [1.2](Version_1.2)
