@@ -4,14 +4,17 @@
 
 <details>
 <summary>Description</summary>
+<p>
 
 * [Start](Start)
 * [Performance](Performance)
 
+</p>
 </details>
 
 <details>
 <summary>Components</summary>
+<p>
 
 * [Components](Components)
 * [ProjectSettings](Component_ProjectSettings)
@@ -27,10 +30,12 @@
 * [OceanData](Component_OceanData)
 * [UnderOceanData](Component_UnderOceanData)
 
+</p>
 </details>
 
 <details>
 <summary>Ocean Effects</summary>
+<p>
 
 * [ShaderDescription](Shader_Description)
 * [Tessellation](EFfect_Tessellation)
@@ -46,10 +51,12 @@
 * [Clip](Effect_Clip)
 * [Ripple](Effect_Ripple)
 
+</p>
 </details>
 
 <details>
 <summary>Under Water Effects</summary>
+<p>
 
 * [Under Water Effects](Effect_UnderWaterEffects)
 * [Lighting](UnderOceanEffect_Lighting)
@@ -57,11 +64,14 @@
 * [Fog](UnderOceanEffect_Fog)
 * [Clip](UnderOceanEffect_Clip)
 
+</p>
 </details>
 
 <details>
 <summary>Versions</summary>
+<p>
 
 * [1.2](Version_1.2)
 
+<p>
 </details>
