@@ -29,3 +29,15 @@ _Lowpolyocean_ is a low polygon style water shader.
 
 ## UnityAssetStore 
 https://assetstore.unity.com/packages/vfx/shaders/directx-11/lowpoly-ocean-134311
+
+## References
+
+Unity Document : https://docs.unity3d.com/Manual/index.html
+
+GPU Gems : https://developer.nvidia.com/gpugems/GPUGems/gpugems_pref01.html
+
+Catlike Coding : https://catlikecoding.com/
+
+Assassin’s Creed III: The tech behind (or beneath) the action : https://www.fxguide.com/featured/assassins-creed-iii-the-tech-behind-or-beneath-the-action/
+
+Reference for HLSL : https://docs.microsoft.com/zh-cn/windows/desktop/direct3dhlsl/dx-graphics-hlsl
