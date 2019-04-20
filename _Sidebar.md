@@ -8,6 +8,7 @@
 
 * [Start](Start)
 * [Performance](Performance)
+* [Shader](Shader_Description)
 
 </p>
 </details>
@@ -37,7 +38,6 @@
 <summary>Ocean Effects</summary>
 <p>
 
-* [ShaderDescription](Shader_Description)
 * [Tessellation](EFfect_Tessellation)
 * [Wave](Effect_Wave)
 * [Wave Gerstner](Effect_WaveGerstner)
