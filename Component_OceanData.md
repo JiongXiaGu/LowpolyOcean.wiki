@@ -1,5 +1,7 @@
 # OceanData
 Responsible for update the water material, provides multiple water data blend and multiple material update.
+
+The water material parameters is save use "ScriptableObject", and the material assignment is use this tool [ShaderAccessor](https://github.com/JiongXiaGu/ShaderAccessor).
 ***
 
 ![OceanData](https://github.com/JiongXiaGu/LowpolyOcean/blob/master/Wiki/Images/OceanData.PNG)
