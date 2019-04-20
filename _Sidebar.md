@@ -8,6 +8,7 @@
 
 * [Start](Start)
 * [Performance](Performance)
+* [Components](Components)
 * [Shader](Shader_Description)
 
 </p>
@@ -17,7 +18,6 @@
 <summary>Components</summary>
 <p>
 
-* [Components](Components)
 * [ProjectSettings](Component_ProjectSettings)
 * [OceanController](Component_OceanController)
 * [OceanCameraTask](Component_OceanCameraTask)
