@@ -19,6 +19,7 @@
      - [ShaderDescription](Shader_Description)
      - [Tessellation](EFfect_Tessellation)
      - [Wave](Effect_Wave)
+     - [Wave Gerstner](Effect_WaveGerstner)
      - [Lighting](Effect_Lighting)
      - [Refraction](Effect_Refraction)
      - [Reflection](Effect_Reflection)
