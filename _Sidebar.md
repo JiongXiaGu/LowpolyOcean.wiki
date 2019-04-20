@@ -1,7 +1,14 @@
 ## Contents 
-* [Home](Home)
+
+[Home](Home)
+
+<details>
+<summary>Description</summary>
+
 * [Start](Start)
 * [Performance](Performance)
+
+</details>
 
 <details>
 <summary>Components</summary>
