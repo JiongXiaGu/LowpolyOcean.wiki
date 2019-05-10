@@ -32,7 +32,7 @@ _Lowpolyocean_ is a low polygon style water shader.
 ## UnityAssetStore 
 https://assetstore.unity.com/packages/vfx/shaders/directx-11/lowpoly-ocean-134311
 
-## References
+## Thanks
 
 Unity Document : https://docs.unity3d.com/Manual/index.html
 
