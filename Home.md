@@ -21,8 +21,6 @@ _Lowpolyocean_ is a low polygon style water shader.
 
 * Use this tool to help serialization material parameters, and draw shader UI : https://github.com/JiongXiaGu/ShaderAccessor 
 
-* Free update for _Scriptable Render Pipeline_ version.
-
 ## DEMO
 
 ### PC & Android
